@@ -1,6 +1,7 @@
 ﻿#include <cmath>
 #include <cstdlib>
 #include <iostream>
+#include <time.h>
 using namespace std;
 
 bool esitlik_kontrolu(int, int);  //Prototip olusturduk.
